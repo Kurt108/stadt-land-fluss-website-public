@@ -2,6 +2,8 @@
 title: "Kontakt"
 ---
 
-<p><strong>Homingberger Gepardenforelle e. V.</strong><br>
-Uferweg 7<br>12345 Homingberg</p>
-<p>E-Mail: <a href="mailto:kontakt@homingberger-gepardenforelle.de">kontakt@homingberger-gepardenforelle.de</a></p>
+**Homingberger Gepardenforelle e. V.**\
+Uferweg 7\
+12345 Homingberg
+
+E-Mail: [kontakt@homingberger-gepardenforelle.de](mailto:kontakt@homingberger-gepardenforelle.de)

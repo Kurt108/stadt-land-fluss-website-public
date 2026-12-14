@@ -1,7 +1,19 @@
 {{ define "main" }}
 <div class="mod_article first last block">
   <div class="ce_text first block">
+    <h1>{{ .Title }}</h1>
     {{ .Content }}
   </div>
+  {{ $last := sub (len .Params.teasers) 1 }}
+  {{ range $i, $t := .Params.teasers }}
+  <div class="ce_text grid2 teaser center{{ if eq $i $last }} last{{ end }} block" style="margin-bottom:30px;">
+    <h3>{{ $t.title }}</h3>
+    <figure class="image_container float_above">
+      <img src="{{ $t.image }}" width="430" height="220" alt="">
+    </figure>
+    <p>{{ $t.text }}</p>
+    <p><a href="{{ $t.link | relURL }}">Weiterlesen...</a></p>
+  </div>
+  {{ end }}
 </div>
 {{ end }}

@@ -2,15 +2,10 @@
 title: "Sitemap"
 ---
 
-<ul class="level_1">
-<li><a href="/">Homingberger Gepardenforelle</a></li>
-<li>Unser Verein
-  <ul class="level_2">
-    <li><a href="/eine-idee-und-ihre-umsetzung/">Eine Idee und ihre Umsetzung</a></li>
-    <li><a href="/wie-alles-begann/">Wie alles begann</a></li>
-    <li><a href="/kurz-und-knapp/">Kurz und knapp</a></li>
-  </ul>
-</li>
-<li><a href="/freie-plaetze/">Freie Patenschaften</a></li>
-<li><a href="/kontakt/">Kontakt</a></li>
-</ul>
+- [Homingberger Gepardenforelle](/stadt-land-fluss-website-public/)
+- Unser Verein
+  - [Eine Idee und ihre Umsetzung](/stadt-land-fluss-website-public/eine-idee-und-ihre-umsetzung/)
+  - [Wie alles begann](/stadt-land-fluss-website-public/wie-alles-begann/)
+  - [Kurz und knapp](/stadt-land-fluss-website-public/kurz-und-knapp/)
+- [Freie Patenschaften](/stadt-land-fluss-website-public/freie-plaetze/)
+- [Kontakt](/stadt-land-fluss-website-public/kontakt/)

@@ -3,9 +3,6 @@ locale = 'de-DE'
 title = 'Homingberger Gepardenforelle e.V.'
 disableKinds = ['taxonomy', 'term']
 
-[markup.goldmark.renderer]
-  unsafe = true
-
 [[menu.main]]
   name = 'Homingberger Gepardenforelle'
   pageRef = '/'

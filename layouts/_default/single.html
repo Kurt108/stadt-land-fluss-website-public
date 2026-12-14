@@ -1,6 +1,12 @@
 {{ define "main" }}
 <div class="mod_article first last block">
   <div class="ce_text first last block">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.image }}
+    <figure class="image_container float_right" style="margin-bottom:20px;margin-left:20px;">
+      <img src="{{ . }}" width="350" height="250" alt="">
+    </figure>
+    {{ end }}
     {{ .Content }}
   </div>
 </div>
