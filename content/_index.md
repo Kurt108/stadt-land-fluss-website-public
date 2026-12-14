@@ -10,7 +10,7 @@ title: "Homingberger Gepardenforelle"
   <figure class="image_container float_above">
     <img src="/stadt-land-fluss-website-public/img/content/Herbst-Karow062-efdbc04b.jpg" width="430" height="220" alt="">
   </figure>
-  <p>Mit unserem Verein haben wir einen Ort geschaffen, an dem Hobbyforscher*innen in kleiner Gruppe, mit viel Geduld und noch mehr Tarnkleidung, dem scheuesten Fisch Brandenburgs nachspüren...</p>
+  <p>Mit unserem Verein haben wir einen Ort geschaffen, an dem Hobbyforscher*innen in kleiner Gruppe, mit viel Geduld und noch mehr Tarnkleidung, dem scheuesten Fisch Niedersachsens nachspüren...</p>
   <p><a href="eine-idee-und-ihre-umsetzung/">Weiterlesen...</a></p>
 </div>
 
