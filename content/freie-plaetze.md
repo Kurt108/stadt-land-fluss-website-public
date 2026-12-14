@@ -4,7 +4,7 @@ title: "Freie Patenschaften"
 
 <p>Wir haben aktuell freie Patenschaften für Forschungsreviere entlang des Homingbachs. Bei Interesse schreibt uns gerne an <a href="mailto:kontakt@homingberger-gepardenforelle.de">kontakt@homingberger-gepardenforelle.de</a> und wir machen ein Kennenlernen aus! Damit wir eure Anfrage direkt einordnen können, gebt uns gerne gleich folgende Infos mit:</p>
 <ul>
-<li>Wohnort/Bezirk in Brandenburg</li>
+<li>Wohnort/Bezirk in Niedersachsen</li>
 <li>Vorerfahrung in der Gewässerbeobachtung</li>
 <li>Ausrüstung: Tarnkleidung oder Kamerafalle bereits vorhanden, oder in den nächsten Monaten zu erwarten?</li>
 <li>Gewünschter Start der Einarbeitung</li>
