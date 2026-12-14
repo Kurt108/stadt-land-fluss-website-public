@@ -1,5 +1,7 @@
 .logo h1{margin:2rem 0;font-size:2.4rem;font-weight:700}
 .logo h1 a{color:#8ac419;text-decoration:none}
+.innerwrapper{height:auto !important}
+.logo{top:auto !important;transform:none !important;float:none !important}
 
 .headerimage .ce_gallery li{display:block;opacity:0;animation:headerfade 30s infinite}
 .headerimage .ce_gallery li:nth-child(1){animation-delay:0s}
