@@ -1,0 +1,103 @@
+{
+  "lockfile-version": 1,
+  "manifest": {
+    "schema-version": "1.19.0",
+    "install": {
+      "hugo": {
+        "pkg-path": "hugo"
+      }
+    },
+    "hook": {},
+    "profile": {},
+    "options": {}
+  },
+  "packages": [
+    {
+      "attr_path": "hugo",
+      "broken": false,
+      "derivation": "/nix/store/npfd5kq46bnwp8rq4903zcc8z4vfbbrq-hugo-0.170.1.drv",
+      "description": "Fast and modern static website engine",
+      "install_id": "hugo",
+      "license": "Apache-2.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "name": "hugo-0.170.1",
+      "pname": "hugo",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T05:50:39.371236Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.170.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/fmbnk21cbzj66vvniwz1l0fxb5fnv8jz-hugo-0.170.1"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "hugo",
+      "broken": false,
+      "derivation": "/nix/store/imk4lqkr4mma741nsb6ydhxwxriyx7cf-hugo-0.170.1.drv",
+      "description": "Fast and modern static website engine",
+      "install_id": "hugo",
+      "license": "Apache-2.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "name": "hugo-0.170.1",
+      "pname": "hugo",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T06:18:08.765177Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.170.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/1s75fq9b6zy8h8kpgn1flgsr46spcizg-hugo-0.170.1"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "hugo",
+      "broken": false,
+      "derivation": "/nix/store/v5vfl00yxp0vpxp8myw5spbqq5dp2fnh-hugo-0.170.1.drv",
+      "description": "Fast and modern static website engine",
+      "install_id": "hugo",
+      "license": "Apache-2.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "name": "hugo-0.170.1",
+      "pname": "hugo",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T06:48:24.133500Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.170.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/l29mrddv4bz2qjl7rg0icncn4p3r6r2w-hugo-0.170.1"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    }
+  ]
+}

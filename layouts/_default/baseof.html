@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Merriweather:300,400,700">
+  <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/custom.css" | relURL }}">
+  <link rel="icon" href="{{ "favicon.ico" | relURL }}" type="image/x-icon">
+</head>
+<body id="top">
+
+<input type="checkbox" id="menu" class="mobile-check">
+<label for="menu" class="button-nav-mobile"></label>
+
+<div class="outer-wrapper">
+  <div class="inner-wrapper">
+
+    <header id="header">
+      <div class="inside">
+        <div class="innerwrapper">
+
+          <div class="logo">
+            <h1><a href="{{ .Site.Home.RelPermalink }}">{{ .Site.Title }}</a></h1>
+          </div>
+
+          <div class="mod_article headerimage first last block">
+            <div class="ce_gallery first last block">
+              <ul>
+                {{- range (slice "Herbst-Karow035-Header-1920-500.jpg" "Herbst-Karow112-Header-1920-500.jpg" "Herbst-Karow128-Header-1920-500.jpg" "Herbst-Karow020-Header-1920-500.jpg" "Herbst-Karow023-Header-1920-500.jpg") }}
+                <li style="background-image:url('{{ printf "img/header/%s" . | relURL }}');"></li>
+                {{- end }}
+              </ul>
+            </div>
+          </div>
+
+          <div class="placeholder"></div>
+
+          <div class="nav-wrapper">
+            <nav class="mod_navigation nav_main block">
+              <ul class="level_1">
+                {{- range .Site.Menus.main }}
+                <li class="{{ if $.IsMenuCurrent "main" . }}trail{{ end }}{{ if .HasChildren }} submenu{{ end }}">
+                  <a href="{{ .URL }}">{{ .Name }}</a>
+                  {{- if .HasChildren }}
+                  <ul class="level_2">
+                    {{- range .Children }}
+                    <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+                    {{- end }}
+                  </ul>
+                  {{- end }}
+                </li>
+                {{- end }}
+              </ul>
+            </nav>
+          </div>
+
+          <div class="mod_breadcrumb block">
+            <ul>
+              <li class="first"><a href="{{ .Site.Home.RelPermalink }}">homingberger-gepardenforelle</a></li>
+              {{- if not .IsHome }}
+              <li class="active last">{{ .Title }}</li>
+              {{- end }}
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+    <div id="wrapper">
+      <div id="container">
+        <div id="main">
+          <div class="inside">
+            {{ block "main" . }}{{ end }}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer id="footer">
+      <div class="inside">
+        <nav class="mod_navigation nav_meta block">
+          <ul class="level_1">
+            {{- range .Site.Menus.footer }}
+            <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+            {{- end }}
+          </ul>
+        </nav>
+
+        <div class="footer-content">
+          <div class="ce_text grid2 first block">
+            <p><strong>{{ .Site.Title }}</strong><br>Forschungsstation Homingberg<br>Uferweg 7, 12345 Homingberg</p>
+            <p>E-Mail: <a href="mailto:kontakt@homingberger-gepardenforelle.de">kontakt@homingberger-gepardenforelle.de</a></p>
+          </div>
+        </div>
+        <div class="copyright">
+          <h6>&copy; Homingberger Gepardenforelle e.V.</h6>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+</body>
+</html>

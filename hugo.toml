@@ -1,0 +1,65 @@
+baseURL = 'https://kurt108.github.io/stadt-land-fluss-website-public/'
+locale = 'de-DE'
+title = 'Homingberger Gepardenforelle e.V.'
+disableKinds = ['taxonomy', 'term']
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[[menu.main]]
+  name = 'Homingberger Gepardenforelle'
+  pageRef = '/'
+  weight = 1
+
+[[menu.main]]
+  name = 'Unser Verein'
+  pageRef = '/eine-idee-und-ihre-umsetzung'
+  weight = 2
+
+[[menu.main]]
+  name = 'Eine Idee und ihre Umsetzung'
+  parent = 'Unser Verein'
+  pageRef = '/eine-idee-und-ihre-umsetzung'
+  weight = 1
+
+[[menu.main]]
+  name = 'Wie alles begann'
+  parent = 'Unser Verein'
+  pageRef = '/wie-alles-begann'
+  weight = 2
+
+[[menu.main]]
+  name = 'Kurz und knapp'
+  parent = 'Unser Verein'
+  pageRef = '/kurz-und-knapp'
+  weight = 3
+
+[[menu.main]]
+  name = 'Freie Patenschaften'
+  pageRef = '/freie-plaetze'
+  weight = 3
+
+[[menu.main]]
+  name = 'Kontakt'
+  pageRef = '/kontakt'
+  weight = 4
+
+[[menu.footer]]
+  name = 'Sitemap'
+  pageRef = '/sitemap'
+  weight = 1
+
+[[menu.footer]]
+  name = 'Impressum'
+  pageRef = '/impressum'
+  weight = 2
+
+[[menu.footer]]
+  name = 'Disclaimer'
+  pageRef = '/disclaimer'
+  weight = 3
+
+[[menu.footer]]
+  name = 'Datenschutz'
+  pageRef = '/datenschutz'
+  weight = 4
